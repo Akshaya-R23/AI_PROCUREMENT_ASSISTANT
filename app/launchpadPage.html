@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{{appTitle}}</title>
+
+        <script>
+            window["sap-ushell-config"] = {
+  "defaultRenderer": "fiori2",
+  "renderers": {
+    "fiori2": {
+      "componentData": {
+        "config": {
+          "enableSearch": false
+        }
+      }
+    }
+  },
+  "applications": {
+    "aiprocurementassistant-open": {
+      "title": "AI Procurement Assistant",
+      "description": "Manage procurement queries with create and edit capabilities in a draft-enabled Fiori app",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./ai-procurement-assistant/webapp",
+      "additionalInformation": "SAPUI5.Component=aiprocurementassistant"
+    },
+    "procurementtrendforecastsapp-open": {
+      "title": "Procurement Trend Forecasts",
+      "description": "Manage and analyze procurement trend forecasts efficiently",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./procurement-trend-forecasts-app/webapp",
+      "additionalInformation": "SAPUI5.Component=procurementtrendforecastsapp"
+    },
+    "purchaseorders-open": {
+      "title": "Purchase Orders",
+      "description": "Manage purchase orders efficiently",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./purchase-orders/webapp",
+      "additionalInformation": "SAPUI5.Component=purchaseorders"
+    },
+    "purchaseordersapp-open": {
+      "title": "Purchase Orders",
+      "description": "Manage purchase orders with create, edit, delete, search, filter, and sort capabilities.",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./purchase-orders-app/webapp",
+      "additionalInformation": "SAPUI5.Component=purchaseordersapp"
+    },
+    "purchaseordersmanagement-open": {
+      "title": "Purchase Orders",
+      "description": "Manage purchase orders efficiently with create, edit, delete, search, and filter capabilities.",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./purchase-orders-management/webapp",
+      "additionalInformation": "SAPUI5.Component=purchaseordersmanagement"
+    },
+    "spendpredictions-open": {
+      "title": "Spend Predictions",
+      "description": "Manage and analyze spend predictions efficiently",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./spend-predictions/webapp",
+      "additionalInformation": "SAPUI5.Component=spendpredictions"
+    },
+    "vendorriskanalyses-open": {
+      "title": "Vendor Risk Analyses",
+      "description": "Manage and analyze vendor risk scores and related data",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./vendor-risk-analyses/webapp",
+      "additionalInformation": "SAPUI5.Component=vendorriskanalyses"
+    },
+    "vendorriskanalysesapp-open": {
+      "title": "Vendor Risk Analyses",
+      "description": "Manage and analyze vendor risk assessments efficiently",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./vendor-risk-analyses-app/webapp",
+      "additionalInformation": "SAPUI5.Component=vendorriskanalysesapp"
+    },
+    "vendors-open": {
+      "title": "Vendors",
+      "description": "Manage vendors efficiently with create, edit, delete, and search capabilities.",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./vendors/webapp",
+      "additionalInformation": "SAPUI5.Component=vendors"
+    },
+    "vendorsmanagement-open": {
+      "title": "Vendors",
+      "description": "Manage vendors efficiently with create, edit, delete, and search capabilities including vendor rating display.",
+      "applicationType": "URL",
+      "navigationMode": "newWindowThenEmbedded",
+      "url": "./vendors-management/webapp",
+      "additionalInformation": "SAPUI5.Component=vendorsmanagement"
+    }
+  }
+};
+        </script>
+        <link rel="stylesheet" href="assets/launchpad.css">
+        <script src="https://ui5.sap.com/1.136.9/test-resources/sap/ushell/bootstrap/sandbox.js"></script>
+        <script
+            src="https://ui5.sap.com/1.136.9/resources/sap-ui-core.js"
+            data-sap-ui-libs="sap.m, sap.ushell, sap.fe.templates"
+            data-sap-ui-compatVersion="edge"
+            data-sap-ui-theme="sap_horizon"
+            data-sap-ui-frameOptions="allow"
+            data-sap-ui-bindingSyntax="complex"
+            data-sap-ui-xx-viewCache="false"
+        ></script>
+        <script>
+            sap.ui.getCore().attachInit(function() {
+                sap.ushell.Container.createRenderer("fiori2", true).then(function(oRenderer) {
+                  oRenderer.placeAt('content');
+                });
+            });
+        </script>
+    </head>
+    <body class="sapUiBody" id="content"></body>
+</html>

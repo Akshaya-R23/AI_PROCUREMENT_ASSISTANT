@@ -1,0 +1,1 @@
+using aI_PROCUREMENT_ASSISTANTSrv as service from '../../srv/service';

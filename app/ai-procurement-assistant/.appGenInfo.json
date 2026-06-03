@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Jun 03 2026 05:51:17 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "CLI",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/service/aI_PROCUREMENT_ASSISTANT/",
+    "appName": "ai-procurement-assistant",
+    "appTitle": "AI Procurement Assistant",
+    "appDescription": "Manage procurement queries with create and edit capabilities in a draft-enabled Fiori app",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.136.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.25.0",
+    "template": "Form Entry Object Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ProcurementQueries"
+      }
+    ],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/ai-procurement-assistant/webapp/index.html"
+  }
+}

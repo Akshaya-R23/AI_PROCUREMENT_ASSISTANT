@@ -1,0 +1,32 @@
+{
+    "version": "0.2",
+    "floorplan": "FE_FEOP",
+    "project": {
+        "name": "ai-procurement-assistant",
+        "targetFolder": "/home/user/projects/AI_PROCUREMENT_ASSISTANT",
+        "title": "AI Procurement Assistant",
+        "description": "Manage procurement queries with create and edit capabilities in a draft-enabled Fiori app",
+        "ui5Version": "1.136.0",
+        "localUI5Version": "1.82.2",
+        "sapux": true
+    },
+    "service": {
+        "servicePath": "/service/aI_PROCUREMENT_ASSISTANT/",
+        "capService": {
+            "projectPath": "/home/user/projects/AI_PROCUREMENT_ASSISTANT",
+            "serviceName": "aI_PROCUREMENT_ASSISTANTSrv",
+            "serviceCdsPath": "srv/service"
+        }
+    },
+    "entityConfig": {
+        "mainEntity": {
+            "entityName": "ProcurementQueries"
+        },
+        "generateFormAnnotations": true
+    },
+    "projectTemplateType": "FORM_ENTRY_OBJECT_PAGE",
+    "telemetryData": {
+        "generationSourceName": "AI Headless",
+        "generationSourceVersion": "1.25.0"
+    }
+}

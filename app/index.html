@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title> Project Preview </title>
+    <script src="https://ui5.sap.com/1.136.9/resources/sap-ui-core.js" 
+            id="sap-ui-bootstrap"
+            data-sap-ui-theme="sap_horizon"
+            data-sap-ui-bindingSyntax="complex" 
+            data-sap-ui-xx-bindingSyntax="complex"
+            data-sap-ui-resourceroots='{"assets": "assets"}' 
+            data-sap-ui-libs="sap.m,sap.uxap,sap.ui.layout,sap.f">
+    </script>
+    <link rel="stylesheet" href="assets/preview.css">
+</head>
+
+<body id="body" class="sapUiBody">
+    <script>
+        "use strict";
+        sap.ui.localResources("assets");
+        (function (jQuery, App, Page) {
+            sap.ui.getCore().attachInit(function () {
+                sap.ui.define([
+                    "sap/ui/core/mvc/Controller",
+                    "sap/ui/model/json/JSONModel"
+                ], function (Controller, JSONModel) {
+                    return Controller.extend("PreviewController", {
+                        onInit: function () {
+
+                            const data = {"Services":[{"ServiceName":"aI_PROCUREMENT_ASSISTANTSrv","DetailsURL":"./service/aI_PROCUREMENT_ASSISTANT/","Metadata":"./service/aI_PROCUREMENT_ASSISTANT/$metadata","Entities":[{"Name":"PurchaseOrders","URL":"./service/aI_PROCUREMENT_ASSISTANT/PurchaseOrders","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/PurchaseOrders#preview-app"},{"Name":"Vendors","URL":"./service/aI_PROCUREMENT_ASSISTANT/Vendors","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/Vendors#preview-app"},{"Name":"SpendPredictions","URL":"./service/aI_PROCUREMENT_ASSISTANT/SpendPredictions","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/SpendPredictions#preview-app"},{"Name":"VendorRiskAnalyses","URL":"./service/aI_PROCUREMENT_ASSISTANT/VendorRiskAnalyses","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/VendorRiskAnalyses#preview-app"},{"Name":"CostSavingSuggestions","URL":"./service/aI_PROCUREMENT_ASSISTANT/CostSavingSuggestions","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/CostSavingSuggestions#preview-app"},{"Name":"ProcurementTrendForecasts","URL":"./service/aI_PROCUREMENT_ASSISTANT/ProcurementTrendForecasts","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/ProcurementTrendForecasts#preview-app"},{"Name":"ProcurementQueries","URL":"./service/aI_PROCUREMENT_ASSISTANT/ProcurementQueries","FioriURL":"$fiori-preview/aI_PROCUREMENT_ASSISTANTSrv/ProcurementQueries#preview-app"}],"EntitiesCount":7}]}
+                            this.getView().setModel(new JSONModel(data));
+                        }
+                    });
+                });
+                var oApp = new App()
+                var previewView = sap.ui.view({
+                    viewName: "assets.Preview",
+                    type: sap.ui.core.mvc.ViewType.XML
+                });
+                oApp.addPage(new Page({
+                    content: [previewView],
+                    showHeader: false
+                })).placeAt("content");
+            });
+
+        }(jQuery, sap.m.App, sap.m.Page));
+    </script>
+    <div id="content"></div>
+</body>
+
+</html>
